@@ -1,3 +1,0 @@
-archivo2 line1
-linea2 
-linea3
