@@ -1,4 +1,0 @@
-hola
-archivo1
-linea nueva
-otra linea
